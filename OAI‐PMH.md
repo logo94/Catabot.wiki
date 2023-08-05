@@ -17,7 +17,7 @@ Per l’accesso ai metadati OAI-PMH consente diverse tipologie di configurazione
 
 Avendo a disposizione un indirizzo OAI-PMH Endpoint, un qualsiasi client può eseguire l'interrogazione ed estrarre i metadati senza bisogno di token o credenziali di accesso. Partendo da un indirizzo, Catabot permette di eseguire l'estrazione automatica di metadati descrittivi relativi ai set di record Dublin Core e il loro export all'interno di un file CSV.
 
-Un Endpoint OAI-PMH segue la struttura di indirizzo URL, è quindi composto da:
+Un Endpoint OAI-PMH segue la stessa struttura di un indirizzo URL, è quindi composto da:
 * un protocollo: `https://`
 * un dominio: `abc.org/`
 * un percorso (o path): `oai/`
@@ -55,3 +55,13 @@ catabot/
   L metadata/
     L OAI/
 ```
+Il file risultante sarà nominato secondo la struttura:
+
+`DATA_DOMINIO_MODULO_STILECSV_metadata.csv`
+
+In cui:
+- [DATA] Data e ora di creazione del file
+- [DOMINIO] Dominio dell'indirizzo OAI Endpoint
+- [MODULO] ogni modulo di Catabot riporta un nome specifico 
+- [STILECSV] aggregazione o moltiplicazione delle colonne
+
