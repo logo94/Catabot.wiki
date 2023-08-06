@@ -26,7 +26,7 @@ In questa guida i moduli verranno trattati singolarmente e in modo da spiegarne 
 Saranno inoltre messi a disposizione dei tutorial prendendo come esempi casi da reali da cui prendere spunto.
 
 ## Specifiche Dublin Core
-Di seguito si fornisce unsa descrizione dei 15 elementi Dublin Core:
+Di seguito si fornisce una descrizione dei 15 elementi Dublin Core utilizzati da Catabot:
 
 > Gli elementi evidenziati coincidono con gli elementi descrittivi elaborati dal Web Archiving Metadata Working Group (WAM) di OCLC, trasversali rispetto ai principali standard di metadatazione (Dublin Core, MARC21, EAD, MODS e Schema.org)
 
